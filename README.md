@@ -340,13 +340,6 @@ No screenshots are included in this repository.
 - Improve uncertainty handling and test robustness to lighting, backgrounds, leaf overlap, and camera variation.
 - Package dataset provenance, model versions, and experiment configurations for reproducible research.
 
-## Contributors
-
-Contributor names and roles were not available in the project files reviewed. Add the verified project members and their contributions here before publication.
-
-| Contributor | Role / contribution |
-| --- | --- |
-| `[Add contributor name]` | `[Add verified contribution]` |
 
 ## License
 
